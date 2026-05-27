@@ -1,0 +1,8 @@
+{
+  "name": "plan-refine",
+  "description": "Planner-critic refinement loop. Iteratively writes and critiques a plan until all gaps are resolved, then exits plan mode for user approval.",
+  "author": {
+    "name": "shivo",
+    "url": "https://github.com/shivo/plan-refine"
+  }
+}

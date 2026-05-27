@@ -1,0 +1,19 @@
+[
+  {"query": "/plan-refine build an auth system with JWT and refresh tokens", "should_trigger": true},
+  {"query": "/plan-refine --rounds 3 redesign the database schema", "should_trigger": true},
+  {"query": "/plan-refine migrate the monolith to microservices", "should_trigger": true},
+  {"query": "/plan-refine add real-time notifications with WebSockets", "should_trigger": true},
+  {"query": "/plan-refine refactor the payment module to use Stripe", "should_trigger": true},
+  {"query": "run the plan-refine skill for adding dark mode support", "should_trigger": true},
+  {"query": "/plan-refine", "should_trigger": true},
+  {"query": "use plan-refine to plan implementing search functionality", "should_trigger": true},
+
+  {"query": "help me write a plan for my project", "should_trigger": false},
+  {"query": "review this pull request", "should_trigger": false},
+  {"query": "fix the bug in auth middleware", "should_trigger": false},
+  {"query": "explain how JWT works", "should_trigger": false},
+  {"query": "write a commit message", "should_trigger": false},
+  {"query": "what is the best way to structure a REST API?", "should_trigger": false},
+  {"query": "refactor this function to be cleaner", "should_trigger": false},
+  {"query": "create a new React component for the dashboard", "should_trigger": false}
+]

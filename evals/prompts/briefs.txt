@@ -1,0 +1,8 @@
+Add JWT authentication with refresh token rotation
+Migrate the REST API from Express to Fastify
+Add full-text search using Elasticsearch
+Redesign the database schema to support multi-tenancy
+Implement a real-time notification system with WebSockets
+Add rate limiting and abuse protection to the API
+Refactor the payment module to use Stripe subscriptions
+Add end-to-end encryption for user messages

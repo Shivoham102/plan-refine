@@ -1,0 +1,2 @@
+description = "Planner-critic refinement loop. Iteratively writes and critiques a plan until all gaps are resolved, then exits plan mode for your approval. Usage: /plan-refine <brief> or /plan-refine --rounds N <brief> or /plan-refine (uses existing plan.md)."
+prompt = "Run the plan-refine skill. Args: {{args}}"

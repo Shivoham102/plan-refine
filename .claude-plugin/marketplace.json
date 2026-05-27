@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "plan-refine",
+  "description": "Planner-critic refinement loop for Claude Code. Iteratively writes and critiques a plan until all gaps are resolved, then exits plan mode for your approval.",
+  "owner": {
+    "name": "Shivoham Angal",
+    "url": "https://github.com/shivo"
+  },
+  "plugins": [
+    {
+      "name": "plan-refine",
+      "description": "Automate the plan → critique → fix loop until a plan is gap-free.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
